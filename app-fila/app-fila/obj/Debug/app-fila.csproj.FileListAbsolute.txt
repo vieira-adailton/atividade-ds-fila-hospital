@@ -1,0 +1,8 @@
+C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\bin\Debug\app-fila.exe.config
+C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\bin\Debug\app-fila.exe
+C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\bin\Debug\app-fila.pdb
+C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\obj\Debug\app-fila.csproj.AssemblyReference.cache
+C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\obj\Debug\app-fila.csproj.CoreCompileInputs.cache
+C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\obj\Debug\app-fila.exe
+C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\obj\Debug\app-fila.pdb
+C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\obj\Debug\app-fila.exe.config
