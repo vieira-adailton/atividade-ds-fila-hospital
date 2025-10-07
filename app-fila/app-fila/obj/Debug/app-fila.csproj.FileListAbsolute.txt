@@ -6,3 +6,11 @@ C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\obj\Debug\app-fila.csproj.
 C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\obj\Debug\app-fila.exe
 C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\obj\Debug\app-fila.pdb
 C:\Users\lab1064\Desktop\Nova pasta\app-fila\app-fila\obj\Debug\app-fila.exe.config
+C:\Users\adailton\Desktop\atividade-trimestre\atividade-ds-fila-hospital\app-fila\app-fila\bin\Debug\app-fila.exe.config
+C:\Users\adailton\Desktop\atividade-trimestre\atividade-ds-fila-hospital\app-fila\app-fila\bin\Debug\app-fila.exe
+C:\Users\adailton\Desktop\atividade-trimestre\atividade-ds-fila-hospital\app-fila\app-fila\bin\Debug\app-fila.pdb
+C:\Users\adailton\Desktop\atividade-trimestre\atividade-ds-fila-hospital\app-fila\app-fila\obj\Debug\app-fila.csproj.AssemblyReference.cache
+C:\Users\adailton\Desktop\atividade-trimestre\atividade-ds-fila-hospital\app-fila\app-fila\obj\Debug\app-fila.exe.config
+C:\Users\adailton\Desktop\atividade-trimestre\atividade-ds-fila-hospital\app-fila\app-fila\obj\Debug\app-fila.csproj.CoreCompileInputs.cache
+C:\Users\adailton\Desktop\atividade-trimestre\atividade-ds-fila-hospital\app-fila\app-fila\obj\Debug\app-fila.exe
+C:\Users\adailton\Desktop\atividade-trimestre\atividade-ds-fila-hospital\app-fila\app-fila\obj\Debug\app-fila.pdb

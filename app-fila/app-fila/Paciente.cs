@@ -57,10 +57,6 @@ namespace app_fila
             Console.ReadLine();
         }
 
-        public void RecebeGrau()
-        {
-            grau = this.grau;
-            Console.ReadLine();
-        }
+       
     }
 }
